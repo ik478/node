@@ -1,0 +1,31 @@
+{
+  "Node": {
+    "version": 1,
+    "description": "Subscribes to an MQTT topic",
+    "language": "Python",
+    "inputs": {
+      "execIn": {
+        "type": "execution",
+        "description": "Trigger input"
+      },
+      "broker": {
+        "type": "string",
+        "description": "MQTT broker address"
+      },
+      "topic": {
+        "type": "string",
+        "description": "MQTT topic to subscribe to"
+      }
+    },
+    "outputs": {
+      "execOut": {
+        "type": "execution",
+        "description": "Trigger output"
+      },
+      "message": {
+        "type": "string",
+        "description": "Last received message"
+      }
+    }
+  }
+}

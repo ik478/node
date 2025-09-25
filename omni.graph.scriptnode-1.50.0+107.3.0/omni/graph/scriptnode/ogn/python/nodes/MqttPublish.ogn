@@ -1,0 +1,31 @@
+{
+  "Node": {
+    "version": 1,
+    "description": "Publishes a message to an MQTT broker",
+    "language": "Python",
+    "inputs": {
+      "execIn": {
+        "type": "execution",
+        "description": "Trigger input"
+      },
+      "broker": {
+        "type": "string",
+        "description": "MQTT broker address"
+      },
+      "topic": {
+        "type": "string",
+        "description": "MQTT topic to publish to"
+      },
+      "message": {
+        "type": "string",
+        "description": "Message payload"
+      }
+    },
+    "outputs": {
+      "execOut": {
+        "type": "execution",
+        "description": "Trigger output"
+      }
+    }
+  }
+}
